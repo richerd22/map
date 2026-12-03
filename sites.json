@@ -175,6 +175,20 @@
   "group": "deep"
  },
  {
+  "host": "exit.cold.fyi",
+  "url": "https://exit.cold.fyi",
+  "name": "The Exit",
+  "blurb": "A love letter to the American exit: the two hotels, the strip mall, the mall, Breezewood and what comes next.",
+  "group": "deep"
+ },
+ {
+  "host": "run.cold.fyi",
+  "url": "https://run.cold.fyi",
+  "name": "The Run",
+  "blurb": "How touring works: booking, deals, settlement night, the van, the crew, merch cuts, visas and taxes.",
+  "group": "deep"
+ },
+ {
   "host": "ghostnaps.com",
   "url": "https://ghostnaps.com",
   "name": "Ghostnaps",

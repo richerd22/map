@@ -213,6 +213,20 @@
    "added": "2026-11-26"
   },
   {
+   "host": "exit.cold.fyi",
+   "name": "The Exit",
+   "blurb": "A love letter to the American exit: the two hotels, the strip mall, the mall, Breezewood and what comes next.",
+   "group": "deep",
+   "added": "2026-12-03"
+  },
+  {
+   "host": "run.cold.fyi",
+   "name": "The Run",
+   "blurb": "How touring works: booking, deals, settlement night, the van, the crew, merch cuts, visas and taxes.",
+   "group": "deep",
+   "added": "2026-12-03"
+  },
+  {
    "host": "ghostnaps.com",
    "name": "Ghostnaps",
    "blurb": "DJ and producer. Official site.",
