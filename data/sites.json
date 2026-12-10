@@ -554,6 +554,20 @@
    "blurb": "This page.",
    "group": "home",
    "added": "2026-10-19"
+  },
+  {
+   "host": "curtain.cold.fyi",
+   "name": "Safety Curtain",
+   "blurb": "Free Resolume plugin for Mac. Your desktop stays black through the whole show.",
+   "group": "shows",
+   "added": "2026-12-10"
+  },
+  {
+   "host": "hancock.cold.fyi",
+   "name": "The Common",
+   "blurb": "A pigeon lives on Boston Common. This is his life, updated as he lives it.",
+   "group": "boston",
+   "added": "2026-12-10"
   }
  ]
 }

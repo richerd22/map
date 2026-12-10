@@ -516,5 +516,19 @@
   "name": "map.cold.fyi",
   "blurb": "This page.",
   "group": "home"
+ },
+ {
+  "host": "curtain.cold.fyi",
+  "url": "https://curtain.cold.fyi",
+  "name": "Safety Curtain",
+  "blurb": "Free Resolume plugin for Mac. Your desktop stays black through the whole show.",
+  "group": "shows"
+ },
+ {
+  "host": "hancock.cold.fyi",
+  "url": "https://hancock.cold.fyi",
+  "name": "The Common",
+  "blurb": "A pigeon lives on Boston Common. This is his life, updated as he lives it.",
+  "group": "boston"
  }
 ]
