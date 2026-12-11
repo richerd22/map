@@ -530,5 +530,33 @@
   "name": "The Common",
   "blurb": "A pigeon lives on Boston Common. This is his life, updated as he lives it.",
   "group": "boston"
+ },
+ {
+  "host": "stack.cold.fyi",
+  "url": "https://stack.cold.fyi",
+  "name": "The Stack",
+  "blurb": "How sound systems work: every box in the chain, Kingston to London, why bass goes through walls, the line array, the famous rooms and what loud does to an ear.",
+  "group": "deep"
+ },
+ {
+  "host": "flyer.cold.fyi",
+  "url": "https://flyer.cold.fyi",
+  "name": "The Flyer",
+  "blurb": "Gig posters and party flyers: letterpress, the Fillmore, punk photocopies, Bronx party flyers, rave flyers, the street and the feed.",
+  "group": "deep"
+ },
+ {
+  "host": "split.cold.fyi",
+  "url": "https://split.cold.fyi",
+  "name": "The Split",
+  "blurb": "How a song gets paid: the two copyrights, the societies, mechanicals, what a stream is worth, deals, sync, the catalog boom and the court file.",
+  "group": "deep"
+ },
+ {
+  "host": "merch.cold.fyi",
+  "url": "https://merch.cold.fyi",
+  "name": "The Merch",
+  "blurb": "The band t-shirt economy: the icons, the merch table, venue merch cuts, how a shirt gets made, bootlegs, vintage tees and the shenanigans.",
+  "group": "deep"
  }
 ]

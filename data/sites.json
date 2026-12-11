@@ -1,573 +1,601 @@
 {
- "groups": [
-  {
-   "id": "boston",
-   "name": "Boston, live",
-   "note": "Tools and feeds about the city, running all day."
-  },
-  {
-   "id": "deep",
-   "name": "Deep dives",
-   "note": "Long, sourced explainers on how things actually work."
-  },
-  {
-   "id": "ghostnaps",
-   "name": "Ghostnaps",
-   "note": "Richard's DJ and producer project. Releases and merch."
-  },
-  {
-   "id": "shows",
-   "name": "For people who work shows",
-   "note": "Ads, visuals, lighting and deal math for DJs, promoters and venues."
-  },
-  {
-   "id": "tools",
-   "name": "Free tools",
-   "note": "Small utilities. No accounts, no signup."
-  },
-  {
-   "id": "play",
-   "name": "Games and toys",
-   "note": "Things to poke at for a minute or an hour."
-  },
-  {
-   "id": "home",
-   "name": "Home base",
-   "note": "Who makes all this."
-  }
- ],
- "sites": [
-  {
-   "host": "common.cold.fyi",
-   "name": "Boston Common LIVE",
-   "blurb": "24/7 Boston skyline cam. A Third Polar Arch stream.",
-   "group": "boston",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "mbta.cold.fyi",
-   "name": "CHARLIE",
-   "blurb": "Live MBTA tracker, down to the individual car.",
-   "group": "boston",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "dockwatch.cold.fyi",
-   "name": "Dockwatch",
-   "blurb": "Bluebikes dock tracker: what's nearby and what's empty.",
-   "group": "boston",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "otf.cold.fyi",
-   "name": "On The Floor Boston",
-   "blurb": "Boston nightlife, so you know where to show up.",
-   "group": "boston",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "bos.cold.fyi",
-   "name": "bostondo",
-   "blurb": "Spin a random Boston neighborhood and go.",
-   "group": "boston",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "alarmclub.boston",
-   "name": "Alarm Club",
-   "blurb": "A scavenger hunt across Boston's 1852 fire alarm box network.",
-   "group": "boston",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "giftshop.alarmclub.boston",
-   "name": "Alarm Club Gift Shop",
-   "blurb": "Alarm Club postcards.",
-   "group": "boston",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "bricks.cold.fyi",
-   "name": "Off the Bricks",
-   "blurb": "Sourced walking hunts through the parts of Boston the red brick line skips.",
-   "group": "boston",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "post.cold.fyi",
-   "name": "Post",
-   "blurb": "Mail sent to a box in Boston, cataloged.",
-   "group": "boston",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "617notary.cold.fyi",
-   "name": "Notary.Boston",
-   "blurb": "Mobile notary in Boston, 24/7. Comes to you.",
-   "group": "boston",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "works.cold.fyi",
-   "name": "How a City Works",
-   "blurb": "Water, power, traffic lights, subways, trash and 911.",
-   "group": "deep",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "streetcode.cold.fyi",
-   "name": "Street Code",
-   "blurb": "What every mark, box, cap and sign on the street means.",
-   "group": "deep",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "airwaves.cold.fyi",
-   "name": "The Airwaves",
-   "blurb": "Every radio signal over a city, from FM and 5G to flight trackers.",
-   "group": "deep",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "showfile.cold.fyi",
-   "name": "The Show File",
-   "blurb": "How an electronic dance music show gets made.",
-   "group": "deep",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "penamnesty.cold.fyi",
-   "name": "Office of Pen Amnesty",
-   "blurb": "Pharma swag: drug rep pens, mugs and why they vanished.",
-   "group": "deep",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "tickets.cold.fyi",
-   "name": "The Ticket",
-   "blurb": "How a concert ticket gets from artist to fan, and who takes a cut on the way.",
-   "group": "deep",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "noise.cold.fyi",
-   "name": "The Noise",
-   "blurb": "Every sound in a city, from sirens and traffic to the hum at 2am.",
-   "group": "deep",
-   "added": "2026-10-22"
-  },
-  {
-   "host": "polo.cold.fyi",
-   "name": "Polo",
-   "blurb": "How Coachella actually works.",
-   "group": "deep",
-   "added": "2026-11-04"
-  },
-  {
-   "host": "wristband.cold.fyi",
-   "name": "The Wristband",
-   "blurb": "How music festivals work, from Newport to Tomorrowland.",
-   "group": "deep",
-   "added": "2026-11-06"
-  },
-  {
-   "host": "lastcall.cold.fyi",
-   "name": "Last Call",
-   "blurb": "How nightlife works, from closing-time laws to getting home.",
-   "group": "deep",
-   "added": "2026-11-06"
-  },
-  {
-   "host": "groove.cold.fyi",
-   "name": "The Groove",
-   "blurb": "How a vinyl record is made, pressed, played and collected.",
-   "group": "deep",
-   "added": "2026-11-15"
-  },
-  {
-   "host": "radiowheel.cold.fyi",
-   "name": "The Radio Wheel",
-   "blurb": "Every GTA radio station, song, host and talk show, and how Rockstar does music.",
-   "group": "deep",
-   "added": "2026-11-15"
-  },
-  {
-   "host": "flip.cold.fyi",
-   "name": "The Flip",
-   "blurb": "How sampling works: the breaks, the machines, the law and the money.",
-   "group": "deep",
-   "added": "2026-11-19"
-  },
-  {
-   "host": "beam.cold.fyi",
-   "name": "The Beam",
-   "blurb": "How laser shows work: the planetarium years, the machines and the rules.",
-   "group": "deep",
-   "added": "2026-11-23"
-  },
-  {
-   "host": "finale.cold.fyi",
-   "name": "The Finale",
-   "blurb": "How fireworks and pyro work: color chemistry, the shows, stage pyro, the law and the disasters.",
-   "group": "deep",
-   "added": "2026-11-26"
-  },
-  {
-   "host": "exit.cold.fyi",
-   "name": "The Exit",
-   "blurb": "A love letter to the American exit: the two hotels, the strip mall, the mall, Breezewood and what comes next.",
-   "group": "deep",
-   "added": "2026-12-03"
-  },
-  {
-   "host": "run.cold.fyi",
-   "name": "The Run",
-   "blurb": "How touring works: booking, deals, settlement night, the van, the crew, merch cuts, visas and taxes.",
-   "group": "deep",
-   "added": "2026-12-03"
-  },
-  {
-   "host": "ghostnaps.com",
-   "name": "Ghostnaps",
-   "blurb": "DJ and producer. Official site.",
-   "group": "ghostnaps",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "tmwy.ghostnaps.com",
-   "name": "TAKE ME WITH YOU!!",
-   "blurb": "A visual album by Ghostnaps.",
-   "group": "ghostnaps",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "start.ghostnaps.com",
-   "name": "LOST FROM THE START",
-   "blurb": "Ghostnaps release page.",
-   "group": "ghostnaps",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "enuff.ghostnaps.com",
-   "name": "CAN'T GET ENUFF",
-   "blurb": "Ghostnaps release page.",
-   "group": "ghostnaps",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "shop.ghostnaps.com",
-   "name": "Shop Ghostnaps",
-   "blurb": "Merch.",
-   "group": "ghostnaps",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "darkroom.ad",
-   "name": "DARKROOM",
-   "blurb": "Meta ads for music and nightlife.",
-   "group": "shows",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "school.darkroom.ad",
-   "name": "Darkroom Ad School",
-   "blurb": "Free Meta ads training for music and nightlife.",
-   "group": "shows",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "frame.thirdpolararch.com",
-   "name": "FRAME",
-   "blurb": "Visuals for DJs and venues: clip packs, live visualizers, VJ tools.",
-   "group": "shows",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "gel.cold.fyi",
-   "name": "GEL",
-   "blurb": "Color for lighting designers: what to mix when.",
-   "group": "shows",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "copro.cold.fyi",
-   "name": "Co-Pro Calculator",
-   "blurb": "Co-promotion deal calculator.",
-   "group": "shows",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "permit.cold.fyi",
-   "name": "Bureau of Effects Regulation",
-   "blurb": "Apply for your RMX-1000 Operator's Permit.",
-   "group": "shows",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "hardstop.cold.fyi",
-   "name": "HARD STOP",
-   "blurb": "Countdown and comms panel for the DJ booth, plus the app that runs the night.",
-   "group": "shows",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "ghostlink.cold.fyi",
-   "name": "GHOST LINK",
-   "blurb": "A small box for the DJ booth: every deck live on any phone browser. It only listens.",
-   "group": "shows",
-   "added": "2026-11-04"
-  },
-  {
-   "host": "club.cold.fyi",
-   "name": "Club",
-   "blurb": "Tools for people who work shows: the booth, the lights, the promo and the deal.",
-   "group": "shows",
-   "added": "2026-11-26"
-  },
-  {
-   "host": "qr.thirdpolararch.com",
-   "name": "QR Code Generator",
-   "blurb": "Free, no signup.",
-   "group": "tools",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "recopro.thirdpolararch.com",
-   "name": "ResizeConvertPRO",
-   "blurb": "Resize and convert files.",
-   "group": "tools",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "airdrop.thirdpolararch.com",
-   "name": "CantAirdropIt",
-   "blurb": "Instant local file optimizer.",
-   "group": "tools",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "collect.thirdpolararch.com",
-   "name": "Collect",
-   "blurb": "Simple lead capture forms.",
-   "group": "tools",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "ooo.thirdpolararch.com",
-   "name": "OOO Generator",
-   "blurb": "Out of office messages, written for you.",
-   "group": "tools",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "mktg.thirdpolararch.com",
-   "name": "SIMPLEMKTGTLBX",
-   "blurb": "150+ free marketing, design and developer tools.",
-   "group": "tools",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "checklistvault.thirdpolararch.com",
-   "name": "ChecklistVault",
-   "blurb": "1,400+ free checklists for business and life.",
-   "group": "tools",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "eyeline.cold.fyi",
-   "name": "EyeLine",
-   "blurb": "A teleprompter that keeps your eyes on the lens.",
-   "group": "tools",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "xbuty.cold.fyi",
-   "name": "X But Y",
-   "blurb": "What if X, but Y? Creative concept generator.",
-   "group": "tools",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "stillpoint.thirdpolararch.com",
-   "name": "Stillpoint",
-   "blurb": "Free breathing and calm app.",
-   "group": "tools",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "overhead.cold.fyi",
-   "name": "Overhead",
-   "blurb": "What's in the sky around you, right now.",
-   "group": "tools",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "settime.cold.fyi",
-   "name": "SET TIME",
-   "blurb": "Music industry survival game. Play the artist or the agent, book the gigs, survive the grind.",
-   "group": "play",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "games.cold.fyi",
-   "name": "Pocket Graveyard",
-   "blurb": "Classic mobile games, all in one place.",
-   "group": "play",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "vault.thirdpolararch.com",
-   "name": "THE VAULT",
-   "blurb": "Can you crack the gatekeeper?",
-   "group": "play",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "pricemaster.thirdpolararch.com",
-   "name": "PriceMaster",
-   "blurb": "Negotiation, captive market capitalism.",
-   "group": "play",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "zap.cold.fyi",
-   "name": "ZAP",
-   "blurb": "Real-world laser tag.",
-   "group": "play",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "beef.cold.fyi",
-   "name": "BEEF",
-   "blurb": "Settle it.",
-   "group": "play",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "wrong.thirdpolararch.com",
-   "name": "Officially Wrong",
-   "blurb": "Settle any argument forever.",
-   "group": "play",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "courtesy.cold.fyi",
-   "name": "Department of Public Courtesy",
-   "blurb": "Citations for bad public manners. No fine. No court. Only the record.",
-   "group": "play",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "excusenote.thirdpolararch.com",
-   "name": "ExcuseNote",
-   "blurb": "Free excuse note generator.",
-   "group": "play",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "smokebreak.cold.fyi",
-   "name": "smokebreak",
-   "blurb": "Step outside, for five.",
-   "group": "play",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "im.cold.fyi",
-   "name": "im.cold.fyi",
-   "blurb": "I'm cold, fyi.",
-   "group": "play",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "shot.thirdpolararch.com",
-   "name": "SHOT.",
-   "blurb": "Every moment, captured.",
-   "group": "play",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "whiteout.cold.fyi",
-   "name": "WHITEOUT",
-   "blurb": "A cold little town at the edge of the ice. Free open-world browser game, solo or with friends.",
-   "group": "play",
-   "added": "2026-11-05"
-  },
-  {
-   "host": "fishtank.cold.fyi",
-   "name": "fishtank",
-   "blurb": "An endless aquarium you can leave on. Looping 4K tanks filmed in Boston.",
-   "group": "play",
-   "added": "2026-11-06"
-  },
-  {
-   "host": "2am.cold.fyi",
-   "name": "2AM",
-   "blurb": "A two-player card game about the night: 62 cards, play the bot or a friend.",
-   "group": "play",
-   "added": "2026-11-27"
-  },
-  {
-   "host": "scurry.cold.fyi",
-   "name": "SCURRY",
-   "blurb": "A Boston Common squirrel game.",
-   "group": "play",
-   "added": "2026-11-27"
-  },
-  {
-   "host": "somelimits.cold.fyi",
-   "name": "SomeLimits",
-   "blurb": "A coaster sim with some limits: place points, drag things, ride it.",
-   "group": "play",
-   "added": "2026-11-27"
-  },
-  {
-   "host": "cold.fyi",
-   "name": "cold.fyi",
-   "blurb": "Every visit leaves a dot. Home of everything .cold.fyi.",
-   "group": "home",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "thirdpolararch.com",
-   "name": "Third Polar Arch",
-   "blurb": "Music and arts collective, Boston. Makes all of this.",
-   "group": "home",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "richard.fun",
-   "name": "richard.fun",
-   "blurb": "Richard Lathrop. DJ, producer, marketer.",
-   "group": "home",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "index.richard.fun",
-   "name": "Index of Works",
-   "blurb": "Richard Lathrop's index of works.",
-   "group": "home",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "map.cold.fyi",
-   "name": "map.cold.fyi",
-   "blurb": "This page.",
-   "group": "home",
-   "added": "2026-10-19"
-  },
-  {
-   "host": "curtain.cold.fyi",
-   "name": "Safety Curtain",
-   "blurb": "Free Resolume plugin for Mac. Your desktop stays black through the whole show.",
-   "group": "shows",
-   "added": "2026-12-10"
-  },
-  {
-   "host": "hancock.cold.fyi",
-   "name": "The Common",
-   "blurb": "A pigeon lives on Boston Common. This is his life, updated as he lives it.",
-   "group": "boston",
-   "added": "2026-12-10"
-  }
- ]
+  "groups": [
+    {
+      "id": "boston",
+      "name": "Boston, live",
+      "note": "Tools and feeds about the city, running all day."
+    },
+    {
+      "id": "deep",
+      "name": "Deep dives",
+      "note": "Long, sourced explainers on how things actually work."
+    },
+    {
+      "id": "ghostnaps",
+      "name": "Ghostnaps",
+      "note": "Richard's DJ and producer project. Releases and merch."
+    },
+    {
+      "id": "shows",
+      "name": "For people who work shows",
+      "note": "Ads, visuals, lighting and deal math for DJs, promoters and venues."
+    },
+    {
+      "id": "tools",
+      "name": "Free tools",
+      "note": "Small utilities. No accounts, no signup."
+    },
+    {
+      "id": "play",
+      "name": "Games and toys",
+      "note": "Things to poke at for a minute or an hour."
+    },
+    {
+      "id": "home",
+      "name": "Home base",
+      "note": "Who makes all this."
+    }
+  ],
+  "sites": [
+    {
+      "host": "common.cold.fyi",
+      "name": "Boston Common LIVE",
+      "blurb": "24/7 Boston skyline cam. A Third Polar Arch stream.",
+      "group": "boston",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "mbta.cold.fyi",
+      "name": "CHARLIE",
+      "blurb": "Live MBTA tracker, down to the individual car.",
+      "group": "boston",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "dockwatch.cold.fyi",
+      "name": "Dockwatch",
+      "blurb": "Bluebikes dock tracker: what's nearby and what's empty.",
+      "group": "boston",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "otf.cold.fyi",
+      "name": "On The Floor Boston",
+      "blurb": "Boston nightlife, so you know where to show up.",
+      "group": "boston",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "bos.cold.fyi",
+      "name": "bostondo",
+      "blurb": "Spin a random Boston neighborhood and go.",
+      "group": "boston",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "alarmclub.boston",
+      "name": "Alarm Club",
+      "blurb": "A scavenger hunt across Boston's 1852 fire alarm box network.",
+      "group": "boston",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "giftshop.alarmclub.boston",
+      "name": "Alarm Club Gift Shop",
+      "blurb": "Alarm Club postcards.",
+      "group": "boston",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "bricks.cold.fyi",
+      "name": "Off the Bricks",
+      "blurb": "Sourced walking hunts through the parts of Boston the red brick line skips.",
+      "group": "boston",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "post.cold.fyi",
+      "name": "Post",
+      "blurb": "Mail sent to a box in Boston, cataloged.",
+      "group": "boston",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "617notary.cold.fyi",
+      "name": "Notary.Boston",
+      "blurb": "Mobile notary in Boston, 24/7. Comes to you.",
+      "group": "boston",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "works.cold.fyi",
+      "name": "How a City Works",
+      "blurb": "Water, power, traffic lights, subways, trash and 911.",
+      "group": "deep",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "streetcode.cold.fyi",
+      "name": "Street Code",
+      "blurb": "What every mark, box, cap and sign on the street means.",
+      "group": "deep",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "airwaves.cold.fyi",
+      "name": "The Airwaves",
+      "blurb": "Every radio signal over a city, from FM and 5G to flight trackers.",
+      "group": "deep",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "showfile.cold.fyi",
+      "name": "The Show File",
+      "blurb": "How an electronic dance music show gets made.",
+      "group": "deep",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "penamnesty.cold.fyi",
+      "name": "Office of Pen Amnesty",
+      "blurb": "Pharma swag: drug rep pens, mugs and why they vanished.",
+      "group": "deep",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "tickets.cold.fyi",
+      "name": "The Ticket",
+      "blurb": "How a concert ticket gets from artist to fan, and who takes a cut on the way.",
+      "group": "deep",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "noise.cold.fyi",
+      "name": "The Noise",
+      "blurb": "Every sound in a city, from sirens and traffic to the hum at 2am.",
+      "group": "deep",
+      "added": "2026-10-22"
+    },
+    {
+      "host": "polo.cold.fyi",
+      "name": "Polo",
+      "blurb": "How Coachella actually works.",
+      "group": "deep",
+      "added": "2026-11-04"
+    },
+    {
+      "host": "wristband.cold.fyi",
+      "name": "The Wristband",
+      "blurb": "How music festivals work, from Newport to Tomorrowland.",
+      "group": "deep",
+      "added": "2026-11-06"
+    },
+    {
+      "host": "lastcall.cold.fyi",
+      "name": "Last Call",
+      "blurb": "How nightlife works, from closing-time laws to getting home.",
+      "group": "deep",
+      "added": "2026-11-06"
+    },
+    {
+      "host": "groove.cold.fyi",
+      "name": "The Groove",
+      "blurb": "How a vinyl record is made, pressed, played and collected.",
+      "group": "deep",
+      "added": "2026-11-15"
+    },
+    {
+      "host": "radiowheel.cold.fyi",
+      "name": "The Radio Wheel",
+      "blurb": "Every GTA radio station, song, host and talk show, and how Rockstar does music.",
+      "group": "deep",
+      "added": "2026-11-15"
+    },
+    {
+      "host": "flip.cold.fyi",
+      "name": "The Flip",
+      "blurb": "How sampling works: the breaks, the machines, the law and the money.",
+      "group": "deep",
+      "added": "2026-11-19"
+    },
+    {
+      "host": "beam.cold.fyi",
+      "name": "The Beam",
+      "blurb": "How laser shows work: the planetarium years, the machines and the rules.",
+      "group": "deep",
+      "added": "2026-11-23"
+    },
+    {
+      "host": "finale.cold.fyi",
+      "name": "The Finale",
+      "blurb": "How fireworks and pyro work: color chemistry, the shows, stage pyro, the law and the disasters.",
+      "group": "deep",
+      "added": "2026-11-26"
+    },
+    {
+      "host": "exit.cold.fyi",
+      "name": "The Exit",
+      "blurb": "A love letter to the American exit: the two hotels, the strip mall, the mall, Breezewood and what comes next.",
+      "group": "deep",
+      "added": "2026-12-03"
+    },
+    {
+      "host": "run.cold.fyi",
+      "name": "The Run",
+      "blurb": "How touring works: booking, deals, settlement night, the van, the crew, merch cuts, visas and taxes.",
+      "group": "deep",
+      "added": "2026-12-03"
+    },
+    {
+      "host": "ghostnaps.com",
+      "name": "Ghostnaps",
+      "blurb": "DJ and producer. Official site.",
+      "group": "ghostnaps",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "tmwy.ghostnaps.com",
+      "name": "TAKE ME WITH YOU!!",
+      "blurb": "A visual album by Ghostnaps.",
+      "group": "ghostnaps",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "start.ghostnaps.com",
+      "name": "LOST FROM THE START",
+      "blurb": "Ghostnaps release page.",
+      "group": "ghostnaps",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "enuff.ghostnaps.com",
+      "name": "CAN'T GET ENUFF",
+      "blurb": "Ghostnaps release page.",
+      "group": "ghostnaps",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "shop.ghostnaps.com",
+      "name": "Shop Ghostnaps",
+      "blurb": "Merch.",
+      "group": "ghostnaps",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "darkroom.ad",
+      "name": "DARKROOM",
+      "blurb": "Meta ads for music and nightlife.",
+      "group": "shows",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "school.darkroom.ad",
+      "name": "Darkroom Ad School",
+      "blurb": "Free Meta ads training for music and nightlife.",
+      "group": "shows",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "frame.thirdpolararch.com",
+      "name": "FRAME",
+      "blurb": "Visuals for DJs and venues: clip packs, live visualizers, VJ tools.",
+      "group": "shows",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "gel.cold.fyi",
+      "name": "GEL",
+      "blurb": "Color for lighting designers: what to mix when.",
+      "group": "shows",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "copro.cold.fyi",
+      "name": "Co-Pro Calculator",
+      "blurb": "Co-promotion deal calculator.",
+      "group": "shows",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "permit.cold.fyi",
+      "name": "Bureau of Effects Regulation",
+      "blurb": "Apply for your RMX-1000 Operator's Permit.",
+      "group": "shows",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "hardstop.cold.fyi",
+      "name": "HARD STOP",
+      "blurb": "Countdown and comms panel for the DJ booth, plus the app that runs the night.",
+      "group": "shows",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "ghostlink.cold.fyi",
+      "name": "GHOST LINK",
+      "blurb": "A small box for the DJ booth: every deck live on any phone browser. It only listens.",
+      "group": "shows",
+      "added": "2026-11-04"
+    },
+    {
+      "host": "club.cold.fyi",
+      "name": "Club",
+      "blurb": "Tools for people who work shows: the booth, the lights, the promo and the deal.",
+      "group": "shows",
+      "added": "2026-11-26"
+    },
+    {
+      "host": "qr.thirdpolararch.com",
+      "name": "QR Code Generator",
+      "blurb": "Free, no signup.",
+      "group": "tools",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "recopro.thirdpolararch.com",
+      "name": "ResizeConvertPRO",
+      "blurb": "Resize and convert files.",
+      "group": "tools",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "airdrop.thirdpolararch.com",
+      "name": "CantAirdropIt",
+      "blurb": "Instant local file optimizer.",
+      "group": "tools",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "collect.thirdpolararch.com",
+      "name": "Collect",
+      "blurb": "Simple lead capture forms.",
+      "group": "tools",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "ooo.thirdpolararch.com",
+      "name": "OOO Generator",
+      "blurb": "Out of office messages, written for you.",
+      "group": "tools",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "mktg.thirdpolararch.com",
+      "name": "SIMPLEMKTGTLBX",
+      "blurb": "150+ free marketing, design and developer tools.",
+      "group": "tools",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "checklistvault.thirdpolararch.com",
+      "name": "ChecklistVault",
+      "blurb": "1,400+ free checklists for business and life.",
+      "group": "tools",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "eyeline.cold.fyi",
+      "name": "EyeLine",
+      "blurb": "A teleprompter that keeps your eyes on the lens.",
+      "group": "tools",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "xbuty.cold.fyi",
+      "name": "X But Y",
+      "blurb": "What if X, but Y? Creative concept generator.",
+      "group": "tools",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "stillpoint.thirdpolararch.com",
+      "name": "Stillpoint",
+      "blurb": "Free breathing and calm app.",
+      "group": "tools",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "overhead.cold.fyi",
+      "name": "Overhead",
+      "blurb": "What's in the sky around you, right now.",
+      "group": "tools",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "settime.cold.fyi",
+      "name": "SET TIME",
+      "blurb": "Music industry survival game. Play the artist or the agent, book the gigs, survive the grind.",
+      "group": "play",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "games.cold.fyi",
+      "name": "Pocket Graveyard",
+      "blurb": "Classic mobile games, all in one place.",
+      "group": "play",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "vault.thirdpolararch.com",
+      "name": "THE VAULT",
+      "blurb": "Can you crack the gatekeeper?",
+      "group": "play",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "pricemaster.thirdpolararch.com",
+      "name": "PriceMaster",
+      "blurb": "Negotiation, captive market capitalism.",
+      "group": "play",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "zap.cold.fyi",
+      "name": "ZAP",
+      "blurb": "Real-world laser tag.",
+      "group": "play",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "beef.cold.fyi",
+      "name": "BEEF",
+      "blurb": "Settle it.",
+      "group": "play",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "wrong.thirdpolararch.com",
+      "name": "Officially Wrong",
+      "blurb": "Settle any argument forever.",
+      "group": "play",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "courtesy.cold.fyi",
+      "name": "Department of Public Courtesy",
+      "blurb": "Citations for bad public manners. No fine. No court. Only the record.",
+      "group": "play",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "excusenote.thirdpolararch.com",
+      "name": "ExcuseNote",
+      "blurb": "Free excuse note generator.",
+      "group": "play",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "smokebreak.cold.fyi",
+      "name": "smokebreak",
+      "blurb": "Step outside, for five.",
+      "group": "play",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "im.cold.fyi",
+      "name": "im.cold.fyi",
+      "blurb": "I'm cold, fyi.",
+      "group": "play",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "shot.thirdpolararch.com",
+      "name": "SHOT.",
+      "blurb": "Every moment, captured.",
+      "group": "play",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "whiteout.cold.fyi",
+      "name": "WHITEOUT",
+      "blurb": "A cold little town at the edge of the ice. Free open-world browser game, solo or with friends.",
+      "group": "play",
+      "added": "2026-11-05"
+    },
+    {
+      "host": "fishtank.cold.fyi",
+      "name": "fishtank",
+      "blurb": "An endless aquarium you can leave on. Looping 4K tanks filmed in Boston.",
+      "group": "play",
+      "added": "2026-11-06"
+    },
+    {
+      "host": "2am.cold.fyi",
+      "name": "2AM",
+      "blurb": "A two-player card game about the night: 62 cards, play the bot or a friend.",
+      "group": "play",
+      "added": "2026-11-27"
+    },
+    {
+      "host": "scurry.cold.fyi",
+      "name": "SCURRY",
+      "blurb": "A Boston Common squirrel game.",
+      "group": "play",
+      "added": "2026-11-27"
+    },
+    {
+      "host": "somelimits.cold.fyi",
+      "name": "SomeLimits",
+      "blurb": "A coaster sim with some limits: place points, drag things, ride it.",
+      "group": "play",
+      "added": "2026-11-27"
+    },
+    {
+      "host": "cold.fyi",
+      "name": "cold.fyi",
+      "blurb": "Every visit leaves a dot. Home of everything .cold.fyi.",
+      "group": "home",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "thirdpolararch.com",
+      "name": "Third Polar Arch",
+      "blurb": "Music and arts collective, Boston. Makes all of this.",
+      "group": "home",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "richard.fun",
+      "name": "richard.fun",
+      "blurb": "Richard Lathrop. DJ, producer, marketer.",
+      "group": "home",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "index.richard.fun",
+      "name": "Index of Works",
+      "blurb": "Richard Lathrop's index of works.",
+      "group": "home",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "map.cold.fyi",
+      "name": "map.cold.fyi",
+      "blurb": "This page.",
+      "group": "home",
+      "added": "2026-10-19"
+    },
+    {
+      "host": "curtain.cold.fyi",
+      "name": "Safety Curtain",
+      "blurb": "Free Resolume plugin for Mac. Your desktop stays black through the whole show.",
+      "group": "shows",
+      "added": "2026-12-10"
+    },
+    {
+      "host": "hancock.cold.fyi",
+      "name": "The Common",
+      "blurb": "A pigeon lives on Boston Common. This is his life, updated as he lives it.",
+      "group": "boston",
+      "added": "2026-12-10"
+    },
+    {
+      "host": "stack.cold.fyi",
+      "name": "The Stack",
+      "blurb": "How sound systems work: every box in the chain, Kingston to London, why bass goes through walls, the line array, the famous rooms and what loud does to an ear.",
+      "group": "deep",
+      "added": "2026-12-10"
+    },
+    {
+      "host": "flyer.cold.fyi",
+      "name": "The Flyer",
+      "blurb": "Gig posters and party flyers: letterpress, the Fillmore, punk photocopies, Bronx party flyers, rave flyers, the street and the feed.",
+      "group": "deep",
+      "added": "2026-12-10"
+    },
+    {
+      "host": "split.cold.fyi",
+      "name": "The Split",
+      "blurb": "How a song gets paid: the two copyrights, the societies, mechanicals, what a stream is worth, deals, sync, the catalog boom and the court file.",
+      "group": "deep",
+      "added": "2026-12-10"
+    },
+    {
+      "host": "merch.cold.fyi",
+      "name": "The Merch",
+      "blurb": "The band t-shirt economy: the icons, the merch table, venue merch cuts, how a shirt gets made, bootlegs, vintage tees and the shenanigans.",
+      "group": "deep",
+      "added": "2026-12-10"
+    }
+  ]
 }
