@@ -558,5 +558,12 @@
   "name": "The Merch",
   "blurb": "The band t-shirt economy: the icons, the merch table, venue merch cuts, how a shirt gets made, bootlegs, vintage tees and the shenanigans.",
   "group": "deep"
+ },
+ {
+  "host": "floe.cold.fyi",
+  "url": "https://floe.cold.fyi",
+  "name": "Floe",
+  "blurb": "File conversion for macOS - images, PDFs, audio and video, right on your Mac. Waitlist open.",
+  "group": "tools"
  }
 ]
