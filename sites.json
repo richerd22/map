@@ -565,5 +565,19 @@
   "name": "Floe",
   "blurb": "File conversion for macOS - images, PDFs, audio and video, right on your Mac. Waitlist open.",
   "group": "tools"
+ },
+ {
+  "host": "boothcam.cold.fyi",
+  "url": "https://boothcam.cold.fyi",
+  "name": "BoothCam",
+  "blurb": "Your crew's phones as live camera sources in Resolume. Mac and phone browser, no app.",
+  "group": "shows"
+ },
+ {
+  "host": "oncue.cold.fyi",
+  "url": "https://oncue.cold.fyi",
+  "name": "ON CUE",
+  "blurb": "A free timing game for the people behind the show: hit the four, ride the fader.",
+  "group": "shows"
  }
 ]
