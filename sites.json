@@ -579,5 +579,12 @@
   "name": "ON CUE",
   "blurb": "A free timing game for the people behind the show: hit the four, ride the fader.",
   "group": "shows"
+ },
+ {
+  "host": "neon.cold.fyi",
+  "url": "https://neon.cold.fyi",
+  "name": "The Neon",
+  "blurb": "How signs light up the world: how neon works, sign painters and ghost signs, Las Vegas, Times Square, Hong Kong, the roadside, billboard laws and saving old signs.",
+  "group": "deep"
  }
 ]
