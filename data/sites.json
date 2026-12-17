@@ -624,6 +624,27 @@
       "blurb": "How signs light up the world: how neon works, sign painters and ghost signs, Las Vegas, Times Square, Hong Kong, the roadside, billboard laws and saving old signs.",
       "group": "deep",
       "added": "2026-12-16"
+    },
+    {
+      "host": "tape.cold.fyi",
+      "name": "The Tape",
+      "blurb": "How magnetic tape works: cassettes and mixtapes, reel-to-reel, 8-track, the Walkman, VHS and the cassette revival.",
+      "group": "deep",
+      "added": "2026-12-16"
+    },
+    {
+      "host": "screen.cold.fyi",
+      "name": "The Screen",
+      "blurb": "How screens and show visuals work: LED walls, projection mapping, VJing, liquid light shows, concert screens and the Sphere.",
+      "group": "deep",
+      "added": "2026-12-16"
+    },
+    {
+      "host": "rider.cold.fyi",
+      "name": "The Rider",
+      "blurb": "What's really in an artist rider: tech and DJ riders, hospitality, advancing, who pays, Van Halen's brown M&Ms and famous requests.",
+      "group": "deep",
+      "added": "2026-12-16"
     }
   ]
 }
