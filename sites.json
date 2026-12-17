@@ -635,5 +635,12 @@
   "name": "The Hold",
   "blurb": "How hold music works: the 1960s patent, Muzak and business music, why it sounds that way on a phone line, Opus No. 1, the psychology of waiting and who gets paid.",
   "group": "deep"
+ },
+ {
+  "host": "softserve.cold.fyi",
+  "url": "https://softserve.cold.fyi",
+  "name": "Soft Serve",
+  "blurb": "Free Resolume source plugin for Mac: a living gradient you drop in a clip slot. Make a flavor and share it as a link.",
+  "group": "shows"
  }
 ]
