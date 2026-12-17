@@ -666,6 +666,13 @@
       "blurb": "How microphones work: dynamic, condenser and ribbon, the studio classics and the SM58, how the mic changed singing, wireless, radio, podcasts, karaoke and the mic drop.",
       "group": "deep",
       "added": "2026-12-17"
+    },
+    {
+      "host": "hold.cold.fyi",
+      "name": "The Hold",
+      "blurb": "How hold music works: the 1960s patent, Muzak and business music, why it sounds that way on a phone line, Opus No. 1, the psychology of waiting and who gets paid.",
+      "group": "deep",
+      "added": "2026-12-17"
     }
   ]
 }
