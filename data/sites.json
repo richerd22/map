@@ -659,6 +659,13 @@
       "blurb": "How stage fog and haze work: why beams need haze, fog machines and hazers, the fluids, low fog and CO2, health and fire alarms, and fog on stage, in clubs, on film and in art.",
       "group": "deep",
       "added": "2026-12-17"
+    },
+    {
+      "host": "mic.cold.fyi",
+      "name": "The Mic",
+      "blurb": "How microphones work: dynamic, condenser and ribbon, the studio classics and the SM58, how the mic changed singing, wireless, radio, podcasts, karaoke and the mic drop.",
+      "group": "deep",
+      "added": "2026-12-17"
     }
   ]
 }
