@@ -607,5 +607,12 @@
   "name": "The Rider",
   "blurb": "What's really in an artist rider: tech and DJ riders, hospitality, advancing, who pays, Van Halen's brown M&Ms and famous requests.",
   "group": "deep"
+ },
+ {
+  "host": "alarm.cold.fyi",
+  "url": "https://alarm.cold.fyi",
+  "name": "The Alarm",
+  "blurb": "How cities raise the alarm: night watchmen and the 1852 fire alarm telegraph, street boxes and dispatch, sirens and test days, emergency broadcasts, 999, 911 and 112, phone alerts and false alarms.",
+  "group": "deep"
  }
 ]
