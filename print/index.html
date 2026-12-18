@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>map.cold.fyi/print - every site is a dot</title>
+<meta name="description" content="The whole cold.fyi and Third Polar Arch network as a printable poster, drawn live from the same data as map.cold.fyi.">
+<link rel="canonical" href="https://map.cold.fyi/print/">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+@page { size: 11in 17in; margin: 0; }
+:root { --bg:#0a0a10; --fg:#fff; --mut:#8c8c94; --line:rgba(255,255,255,.14);
+  --g0:#9cc4d9; --g1:#c9b8f0; --g2:#f0a8b8; --g3:#b8e0c2; --g4:#f0d79c; --g5:#f0b89c; --g6:#ffffff;
+  --mono:"DM Mono", ui-monospace, "SF Mono", Menlo, monospace; }
+.paper { --bg:#f4f1ea; --fg:#111; --mut:#6b6b70; --line:rgba(0,0,0,.18);
+  --g0:#2f6f8f; --g1:#6a4fb0; --g2:#b0405e; --g3:#2f7d4a; --g4:#9a7414; --g5:#b05a2a; --g6:#111; }
+* { box-sizing:border-box; }
+html, body { margin:0; background:#3a3a40; }
+body { font:400 10px/1.35 var(--mono); -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.sheet { width:11in; height:17in; margin:20px auto 40px; background:var(--bg); color:var(--fg); padding:.6in .65in .5in; display:flex; flex-direction:column; overflow:hidden; box-shadow:0 10px 40px rgba(0,0,0,.4); }
+.g0{--c:var(--g0)} .g1{--c:var(--g1)} .g2{--c:var(--g2)} .g3{--c:var(--g3)} .g4{--c:var(--g4)} .g5{--c:var(--g5)} .g6{--c:var(--g6)}
+.kick { display:flex; justify-content:space-between; font-size:11px; letter-spacing:.04em; color:var(--mut); }
+.kick b { color:var(--fg); font-weight:500; }
+h1 { font:300 64px/1 var(--mono); letter-spacing:-.035em; margin:.32in 0 .1in; }
+.count { font-size:13px; margin:0 0 .25in; }
+.count .mut { color:var(--mut); margin-left:10px; }
+svg { display:block; width:100%; height:auto; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.star { fill:var(--fg); opacity:.18; }
+.link { stroke:var(--c); stroke-width:.7; opacity:.5; }
+.core { fill:var(--c); }
+.glabel { fill:var(--c); font:500 10px var(--mono); letter-spacing:.08em; text-transform:uppercase; }
+.dl { fill:var(--fg); opacity:.82; font:400 6.4px var(--mono); }
+.index { columns:3; column-gap:.35in; margin-top:.3in; flex:1; }
+.pg { break-inside:avoid; margin:0 0 .16in; }
+.pg h2 { font:500 10.5px var(--mono); letter-spacing:.06em; text-transform:uppercase; margin:0 0 4px; display:flex; align-items:center; gap:7px; color:var(--c); }
+.sw { width:7px; height:7px; border-radius:50%; background:var(--c); }
+.pg ul { list-style:none; margin:0; padding:0; border-top:1px solid var(--line); }
+.pg li { display:flex; align-items:baseline; gap:4px; padding:2.2px 0; font-size:8.6px; }
+.pg .n { white-space:nowrap; }
+.pg .dots { flex:1; border-bottom:1px dotted var(--line); transform:translateY(-2px); min-width:8px; }
+.pg .h { color:var(--mut); white-space:nowrap; }
+.foot { display:flex; justify-content:space-between; border-top:1px solid var(--line); padding-top:8px; color:var(--mut); font-size:9.5px; }
+.bar { font:12px var(--mono); color:#ddd; text-align:center; padding:14px 0 0; }
+.bar button, .bar a { font:inherit; color:#fff; background:none; border:0; margin:0 8px; cursor:pointer; text-decoration:underline; padding:0; }
+@media print { html, body { background:var(--bg); } .sheet { margin:0; box-shadow:none; } .bar { display:none; } }
+</style>
+</head>
+<body>
+<div class="bar"><button onclick="window.print()">print / save as PDF</button><button id="theme">dark / paper</button><a href="../">back to the map</a></div>
+<div class="sheet">
+  <div class="kick"><span><b>cold.fyi</b> / map</span><span>a third polar arch network, boston</span></div>
+  <h1>every site is a dot.</h1>
+  <p class="count" id="count">&nbsp;</p>
+  <div id="field"></div>
+  <div class="index" id="index"></div>
+  <div class="foot"><span>made with &lt;3 in boston by Third Polar Arch</span><span>map.cold.fyi/print - drawn live from the same data as the map</span></div>
+</div>
+<script>
+(function () {
+  // Same layout idea as build.py: one constellation per group, golden-angle spiral, nearest-sibling lines.
+  var W = 1000, H = 640;
+  var ANCHORS = [[0.19, 0.30], [0.50, 0.18], [0.81, 0.24], [0.79, 0.70], [0.21, 0.74], [0.50, 0.80], [0.50, 0.47]];
+  var NS = 'http://www.w3.org/2000/svg';
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function rng(seed) { var h = 2166136261; for (var i = 0; i < seed.length; i++) { h ^= seed.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return function () { h = Math.imul(h ^ (h >>> 15), 2246822507); h = Math.imul(h ^ (h >>> 13), 3266489909); h ^= h >>> 16; return (h >>> 0) / 4294967296; }; }
+
+  function layout(data) {
+    var pts = [], golden = Math.PI * (3 - Math.sqrt(5));
+    data.groups.forEach(function (g, gi) {
+      var a0 = ANCHORS[gi % ANCHORS.length], cx = a0[0] * W, cy = a0[1] * H, r = rng(g.id);
+      data.sites.filter(function (s) { return s.group === g.id; }).forEach(function (s, i) {
+        var rad = 16 + 21 * Math.sqrt(i + 0.6), a = i * golden + (r() - 0.5) * 0.5;
+        pts.push({ s: s, gi: gi, x: +(cx + rad * Math.cos(a) * 1.25).toFixed(1), y: +(cy + rad * Math.sin(a)).toFixed(1) });
+      });
+    });
+    // keep every dot inside the frame
+    var minY = Math.min.apply(null, pts.map(function (p) { return p.y; })), maxY = Math.max.apply(null, pts.map(function (p) { return p.y; }));
+    var top = 34, bot = H - 18, k = Math.min(1, (bot - top) / (maxY - minY));
+    pts.forEach(function (p) { p.y = +(top + (p.y - minY) * k).toFixed(1); });
+    return pts;
+  }
+
+  function labels(pts, fs, taken) {
+    var placed = (taken || []).slice(), out = [];
+    function hit(a, b) { return !(a[2] < b[0] || a[0] > b[2] || a[3] < b[1] || a[1] > b[3]); }
+    var dots = pts.map(function (p) { return [p.x - 4, p.y - 4, p.x + 4, p.y + 4]; });
+    pts.forEach(function (p, pi) {
+      var w = p.s.name.length * fs * 0.6, x = p.x, y = p.y;
+      var tries = [['start', x + 6, y + fs * 0.35, [x + 5, y - fs * 0.6, x + 6 + w, y + fs * 0.5]],
+                   ['end', x - 6, y + fs * 0.35, [x - 6 - w, y - fs * 0.6, x - 5, y + fs * 0.5]],
+                   ['middle', x, y - 7, [x - w / 2, y - 7 - fs, x + w / 2, y - 6]],
+                   ['middle', x, y + 7 + fs * 0.8, [x - w / 2, y + 6, x + w / 2, y + 8 + fs]]];
+      var pick = null;
+      for (var t = 0; t < tries.length && !pick; t++) {
+        var b = tries[t][3];
+        if (b[0] < 2 || b[2] > W - 2 || b[1] < 2 || b[3] > H - 2) continue;
+        if (placed.some(function (q) { return hit(b, q); })) continue;
+        if (dots.some(function (d, di) { return di !== pi && hit(b, d); })) continue;
+        pick = tries[t];
+      }
+      pick = pick || tries[0];
+      placed.push(pick[3]);
+      out.push({ p: p, anchor: pick[0], x: pick[1], y: pick[2] });
+    });
+    return out;
+  }
+
+  function draw(data) {
+    var pts = layout(data), r = rng('stars'), svg = [];
+    svg.push('<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Every site, drawn as a dot and grouped by kind">');
+    for (var i = 0; i < 220; i++) svg.push('<circle class="star" cx="' + (r() * W).toFixed(0) + '" cy="' + (r() * H).toFixed(0) + '" r="' + [0.5, 0.7, 0.9][Math.floor(r() * 3)] + '"/>');
+    pts.forEach(function (p, i) {
+      var best = null, bd = Infinity;
+      for (var j = 0; j < i; j++) { var q = pts[j]; if (q.gi !== p.gi) continue; var d = (q.x - p.x) * (q.x - p.x) + (q.y - p.y) * (q.y - p.y); if (d < bd) { bd = d; best = q; } }
+      if (best) svg.push('<line class="link g' + p.gi + '" x1="' + best.x + '" y1="' + best.y + '" x2="' + p.x + '" y2="' + p.y + '"/>');
+    });
+    var gboxes = [];
+    data.groups.forEach(function (g, gi) {
+      var mine = pts.filter(function (p) { return p.gi === gi; }); if (!mine.length) return;
+      var x = mine.reduce(function (a, p) { return a + p.x; }, 0) / mine.length;
+      var w = g.name.length * 7.2, ys = mine.map(function (p) { return p.y; });
+      var y = Math.max(12, Math.min.apply(null, ys) - 16);
+      var box = [x - w / 2, y - 9, x + w / 2, y + 2];
+      var clash = pts.some(function (p) { return p.gi !== gi && p.x > box[0] - 6 && p.x < box[2] + 6 && p.y > box[1] - 6 && p.y < box[3] + 6; });
+      if (clash) { y = Math.min(H - 6, Math.max.apply(null, ys) + 20); box = [x - w / 2, y - 9, x + w / 2, y + 2]; }
+      gboxes.push(box);
+      svg.push('<text class="glabel g' + gi + '" x="' + x.toFixed(0) + '" y="' + y.toFixed(0) + '" text-anchor="middle">' + esc(g.name.toLowerCase()) + '</text>');
+    });
+    pts.forEach(function (p) { svg.push('<circle class="core g' + p.gi + '" cx="' + p.x + '" cy="' + p.y + '" r="2.6"/>'); });
+    labels(pts, 6.4, gboxes).forEach(function (l) { svg.push('<text class="dl" x="' + l.x.toFixed(1) + '" y="' + l.y.toFixed(1) + '" text-anchor="' + l.anchor + '">' + esc(l.p.s.name) + '</text>'); });
+    svg.push('</svg>');
+    document.getElementById('field').innerHTML = svg.join('');
+
+    document.getElementById('index').innerHTML = data.groups.map(function (g, gi) {
+      return '<section class="pg g' + gi + '"><h2><span class="sw"></span>' + esc(g.name) + '</h2><ul>' +
+        data.sites.filter(function (s) { return s.group === g.id; }).map(function (s) {
+          return '<li><span class="n">' + esc(s.name) + '</span><span class="dots"></span><span class="h">' + esc(s.host) + '</span></li>';
+        }).join('') + '</ul></section>';
+    }).join('');
+
+    var roots = {}; data.sites.forEach(function (s) { roots[s.host.split('.').slice(-2).join('.')] = 1; });
+    var d = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    document.getElementById('count').innerHTML = data.sites.length + ' sites. ' + Object.keys(roots).length + ' domains. one universe.<span class="mut">as of ' + d + '</span>';
+    document.documentElement.setAttribute('data-ready', '1');
+  }
+
+  if (/paper/.test(location.search + location.hash)) document.documentElement.classList.add('paper');
+  document.getElementById('theme').onclick = function () { document.documentElement.classList.toggle('paper'); };
+  fetch('../data/sites.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(draw).catch(function () {
+    document.getElementById('count').textContent = 'could not load the site list - try again in a minute.';
+  });
+})();
+</script>
+</body>
+</html>
