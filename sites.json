@@ -698,5 +698,12 @@
   "name": "The Laugh",
   "blurb": "How laugh tracks and audiences work: the engineer with the padlocked box, hired clappers, free tickets and six-hour tapings, crowd noise in empty stadiums, laughing records, and six cans of laughter you can open.",
   "group": "deep"
+ },
+ {
+  "host": "banned.cold.fyi",
+  "url": "https://banned.cold.fyi",
+  "name": "Banned in Boston",
+  "blurb": "The strange laws of Boston and Massachusetts, each looked up in the actual text: the brothel myth, happy hour, blue laws, dyed chicks, banned books and five-shilling Christmas, with a stack of claims to stamp real or fake.",
+  "group": "deep"
  }
 ]
