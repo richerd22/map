@@ -708,6 +708,13 @@
       "blurb": "How ice cream truck music works: the bells, the music boxes, the Mister Softee jingle, Turkey in the Straw, the garbage trucks that play Beethoven, and the rules on when it has to go quiet.",
       "group": "deep",
       "added": "2026-12-23"
+    },
+    {
+      "host": "jingle.cold.fyi",
+      "name": "The Jingle",
+      "blurb": "How radio jingles work: the Dallas studios that sang for stations everywhere, the session, Top 40, pirate ships and the BBC, the legal ID, what it costs to be sung, and a cart machine that sings your call letters.",
+      "group": "deep",
+      "added": "2026-12-23"
     }
   ]
 }
