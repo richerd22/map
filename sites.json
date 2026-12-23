@@ -684,5 +684,12 @@
   "name": "The Jingle",
   "blurb": "How radio jingles work: the Dallas studios that sang for stations everywhere, the session, Top 40, pirate ships and the BBC, the legal ID, what it costs to be sung, and a cart machine that sings your call letters.",
   "group": "deep"
+ },
+ {
+  "host": "countdown.cold.fyi",
+  "url": "https://countdown.cold.fyi",
+  "name": "The Countdown",
+  "blurb": "Why we count backward: the silent film that put it before a rocket launch, T-minus and holds, film leader, what drops at midnight, shot clocks, crosswalks, live TV and count-ins, with a ten-second countdown you can run five ways.",
+  "group": "deep"
  }
 ]
