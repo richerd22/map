@@ -108,6 +108,13 @@
       "added": "2026-10-19"
     },
     {
+      "host": "deepdive.cold.fyi",
+      "name": "Deepdive",
+      "blurb": "Every deep dive in one pool: search all of them, or cannonball into one.",
+      "group": "deep",
+      "added": "2026-12-23"
+    },
+    {
       "host": "works.cold.fyi",
       "name": "How a City Works",
       "blurb": "Water, power, traffic lights, subways, trash and 911.",

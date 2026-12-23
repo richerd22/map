@@ -70,6 +70,13 @@
   "group": "boston"
  },
  {
+  "host": "deepdive.cold.fyi",
+  "url": "https://deepdive.cold.fyi",
+  "name": "Deepdive",
+  "blurb": "Every deep dive in one pool: search all of them, or cannonball into one.",
+  "group": "deep"
+ },
+ {
   "host": "works.cold.fyi",
   "url": "https://works.cold.fyi",
   "name": "How a City Works",
