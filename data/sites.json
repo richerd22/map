@@ -694,6 +694,13 @@
       "blurb": "How short sounds work: the NBC chimes, startup chords, the Intel and Netflix logos, station melodies and doorbells, how two seconds of sound get designed and who can own them.",
       "group": "deep",
       "added": "2026-12-23"
+    },
+    {
+      "host": "testcard.cold.fyi",
+      "name": "The Test Card",
+      "blurb": "What TV showed when nothing was on: the BBC girl and clown, the Indian-head card, color bars, the Philips circle, the music that played over them, and how stations said good night.",
+      "group": "deep",
+      "added": "2026-12-23"
     }
   ]
 }
