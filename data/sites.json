@@ -680,6 +680,13 @@
       "blurb": "Free Resolume source plugin for Mac: a living gradient you drop in a clip slot. Make a flavor and share it as a link.",
       "group": "shows",
       "added": "2026-12-17"
+    },
+    {
+      "host": "library.cold.fyi",
+      "name": "The Library",
+      "blurb": "How library music works: De Wolfe and silent-film cues, KPM and the great catalogs, the composers, the TV themes, the sessions, the records hip-hop sampled and who gets paid.",
+      "group": "deep",
+      "added": "2026-12-22"
     }
   ]
 }
