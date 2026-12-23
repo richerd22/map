@@ -663,5 +663,12 @@
   "name": "The Test Card",
   "blurb": "What TV showed when nothing was on: the BBC girl and clown, the Indian-head card, color bars, the Philips circle, the music that played over them, and how stations said good night.",
   "group": "deep"
+ },
+ {
+  "host": "truck.cold.fyi",
+  "url": "https://truck.cold.fyi",
+  "name": "The Truck",
+  "blurb": "How ice cream truck music works: the bells, the music boxes, the Mister Softee jingle, Turkey in the Straw, the garbage trucks that play Beethoven, and the rules on when it has to go quiet.",
+  "group": "deep"
  }
 ]
