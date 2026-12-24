@@ -712,5 +712,19 @@
   "name": "The Mirror Ball",
   "blurb": "How mirror balls work: an electricians' dance in 1897, the 1917 patent, the Louisville factory, the Loft and Studio 54, stadium giants, films, art and satellites, with a ball you can spin and three lamps to aim at it.",
   "group": "deep"
+ },
+ {
+  "host": "horn.cold.fyi",
+  "url": "https://horn.cold.fyi",
+  "name": "The Horn",
+  "blurb": "Every horn that means something: the DJ air horn's road from Jamaica to Hot 97, NHL goal horns, train and ship signals, foghorns, the Klaxon and the vuvuzela, with six horns to blow and a listener to walk down the road.",
+  "group": "deep"
+ },
+ {
+  "host": "click.cold.fyi",
+  "url": "https://click.cold.fyi",
+  "name": "The Click",
+  "blurb": "Who keeps the time: the metronome's real inventor, cartoon click tracks, allegro in numbers, why people tap early, timecode, MIDI clock and the sync button, with a click to tap along to.",
+  "group": "deep"
  }
 ]
