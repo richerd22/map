@@ -733,5 +733,33 @@
   "name": "The Ringtone",
   "blurb": "How phones learned to sing: the first bells, the Nokia tune, Crazy Frog, who got paid, caller tunes and why yours is on silent, with a phone to ring and 45 countries to call.",
   "group": "deep"
+ },
+ {
+  "host": "announcer.cold.fyi",
+  "url": "https://announcer.cold.fyi",
+  "name": "The Announcer",
+  "blurb": "The people behind the voices of trains, airports, cockpits, phones and clocks: Mind the gap, the speaking clock, the first Siri and AI copies, with a departure board that reads your delay aloud.",
+  "group": "deep"
+ },
+ {
+  "host": "ghostlight.cold.fyi",
+  "url": "https://ghostlight.cold.fyi",
+  "name": "The Ghost Light",
+  "blurb": "Why theaters are afraid of the dark: the ghost light, Macbeth, whistling, purple, gaslight, the fires behind the exit signs and the ghosts who stayed, with a dark stage and a lamp to carry.",
+  "group": "deep"
+ },
+ {
+  "host": "organ.cold.fyi",
+  "url": "https://organ.cold.fyi",
+  "name": "The Organ",
+  "blurb": "Who plays the music at a ballgame: Gladys Goodding, Nancy Faust, the Charge fanfare, walk-up songs and the organists who got ejected, with an organ and a scoreboard to play.",
+  "group": "deep"
+ },
+ {
+  "host": "animatronic.cold.fyi",
+  "url": "https://animatronic.cold.fyi",
+  "name": "The Animatronic",
+  "blurb": "Who built the robots and why they stopped: clockwork ducks, Disney's Lincoln, the pizza bands, Jaws, the broken yeti and the uncanny valley, with a robot walrus to program.",
+  "group": "deep"
  }
 ]
