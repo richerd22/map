@@ -726,5 +726,12 @@
   "name": "The Click",
   "blurb": "Who keeps the time: the metronome's real inventor, cartoon click tracks, allegro in numbers, why people tap early, timecode, MIDI clock and the sync button, with a click to tap along to.",
   "group": "deep"
+ },
+ {
+  "host": "ringtone.cold.fyi",
+  "url": "https://ringtone.cold.fyi",
+  "name": "The Ringtone",
+  "blurb": "How phones learned to sing: the first bells, the Nokia tune, Crazy Frog, who got paid, caller tunes and why yours is on silent, with a phone to ring and 45 countries to call.",
+  "group": "deep"
  }
 ]
