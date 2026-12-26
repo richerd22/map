@@ -799,6 +799,13 @@
       "blurb": "Who built the robots and why they stopped: clockwork ducks, Disney's Lincoln, the pizza bands, Jaws, the broken yeti and the uncanny valley, with a robot walrus to program.",
       "group": "deep",
       "added": "2026-12-24"
+    },
+    {
+      "host": "multiplex.cold.fyi",
+      "name": "The Multiplex",
+      "blurb": "Movies from the blank page to the popcorn: scripts and credits, film sets, novelizations, 600-pound IMAX prints, encrypted keys and A-List, with two projectors to run.",
+      "group": "deep",
+      "added": "2026-12-26"
     }
   ]
 }
