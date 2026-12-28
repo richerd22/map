@@ -806,6 +806,13 @@
       "blurb": "Movies from the blank page to the popcorn: scripts, sets, test screenings, 600-pound IMAX prints, ScreenX and 4DX, the box office count, film strips and how to keep them, collectible buckets and A-List, with two projectors to run.",
       "group": "deep",
       "added": "2026-12-26"
+    },
+    {
+      "host": "patch.cold.fyi",
+      "name": "The Patch",
+      "blurb": "What to try first when something breaks in a club: sound, decks, lights, video.",
+      "group": "shows",
+      "added": "2026-12-28"
     }
   ]
 }
