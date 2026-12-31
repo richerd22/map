@@ -819,6 +819,13 @@
   "group": "deep"
  },
  {
+  "host": "drivein.cold.fyi",
+  "url": "https://drivein.cold.fyi",
+  "name": "The Drive-In",
+  "blurb": "How they work, who was kept out, what closed them and how to go. Sit behind the wheel on the front page and make the sun set.",
+  "group": "deep"
+ },
+ {
   "host": "trailer.cold.fyi",
   "url": "https://trailer.cold.fyi",
   "name": "The Trailer",
