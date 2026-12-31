@@ -817,5 +817,12 @@
   "name": "The Slot",
   "blurb": "How slot machines work, from Charles Fey's bell to the chip: fruit, near misses, losses that sound like wins, and hold. With a machine that can tell the truth.",
   "group": "deep"
+ },
+ {
+  "host": "trailer.cold.fyi",
+  "url": "https://trailer.cold.fyi",
+  "name": "The Trailer",
+  "blurb": "Why it's called that when it comes first, who cuts them, the voice, the noise and the lawsuit. Cut one film four ways on the front page.",
+  "group": "deep"
  }
 ]
