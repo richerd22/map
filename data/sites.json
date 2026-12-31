@@ -841,6 +841,20 @@
       "blurb": "Why bands leave and come back: opera repeats, paid clappers, the bans at La Scala and the Met, Elvis leaving the building, curfews and why crowds clap in time.",
       "group": "deep",
       "added": "2026-12-31"
+    },
+    {
+      "host": "playerpiano.cold.fyi",
+      "name": "The Player Piano",
+      "blurb": "How a roll of paper plays a piano, the Pianola boom, the 1908 Supreme Court case, reproducing pianos and Nancarrow. With a paper roll you can punch.",
+      "group": "deep",
+      "added": "2026-12-31"
+    },
+    {
+      "host": "slot.cold.fyi",
+      "name": "The Slot",
+      "blurb": "How slot machines work, from Charles Fey's bell to the chip: fruit, near misses, losses that sound like wins, and hold. With a machine that can tell the truth.",
+      "group": "deep",
+      "added": "2026-12-31"
     }
   ]
 }
