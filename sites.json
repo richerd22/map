@@ -775,5 +775,26 @@
   "name": "The Patch",
   "blurb": "What to try first when something breaks in a club: sound, decks, lights, video.",
   "group": "shows"
+ },
+ {
+  "host": "jukebox.cold.fyi",
+  "url": "https://jukebox.cold.fyi",
+  "name": "The Jukebox",
+  "blurb": "Coin-operated music from an 1889 saloon to a phone app: Wurlitzer and Seeburg, how the mechanism finds your record, the operators who really owned the machines, the mob hearings, who got paid, and a selector to play.",
+  "group": "deep"
+ },
+ {
+  "host": "photobooth.cold.fyi",
+  "url": "https://photobooth.cold.fyi",
+  "name": "The Photo Booth",
+  "blurb": "How a photo booth makes a strip with no film, why it is four poses, purikura, four-cut shops, and the last few hundred analog booths.",
+  "group": "deep"
+ },
+ {
+  "host": "claw.cold.fyi",
+  "url": "https://claw.cold.fyi",
+  "name": "The Claw",
+  "blurb": "How claw machines work, who sets the odds, the FBI raids of 1951, UFO Catchers, and the rules country by country. With a machine you set and then play.",
+  "group": "deep"
  }
 ]
