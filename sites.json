@@ -796,5 +796,12 @@
   "name": "The Claw",
   "blurb": "How claw machines work, who sets the odds, the FBI raids of 1951, UFO Catchers, and the rules country by country. With a machine you set and then play.",
   "group": "deep"
+ },
+ {
+  "host": "encore.cold.fyi",
+  "url": "https://encore.cold.fyi",
+  "name": "The Encore",
+  "blurb": "Why bands leave and come back: opera repeats, paid clappers, the bans at La Scala and the Met, Elvis leaving the building, curfews and why crowds clap in time.",
+  "group": "deep"
  }
 ]
