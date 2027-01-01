@@ -819,6 +819,13 @@
   "group": "deep"
  },
  {
+  "host": "mascot.cold.fyi",
+  "url": "https://mascot.cold.fyi",
+  "name": "The Mascot",
+  "blurb": "Who's inside, how hot it gets, what it pays and who swung first. Work one shift in the suit on the front page.",
+  "group": "deep"
+ },
+ {
   "host": "drivein.cold.fyi",
   "url": "https://drivein.cold.fyi",
   "name": "The Drive-In",
